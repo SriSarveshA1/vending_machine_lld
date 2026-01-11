@@ -1,0 +1,12 @@
+export enum VendingMachineStates {
+  IDLE = "IDLE",
+  RECEIVE_USER_INPUT = "RECEIVE_USER_INPUT",
+  PROCESS_PAYMENT = "PROCESS_PAYMENT",
+  DISPENSE_ITEMS = "DISPENSE_ITEMS",
+}
+
+export enum TransactionStatus {
+  OPEN = "OPEN",
+  STOPPED = "STOPPED",
+  COMPLETED = "COMPLETED",
+}
